@@ -1,0 +1,40 @@
+window, box, label, button {
+    background: transparent;
+    border: none;
+    border-image: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window {
+    background: rgba(178, 200, 228, 0.09);
+}
+
+.lyric {
+    padding: 8px 18px;
+    color: #e6e9ef;
+    font: bold 20px "DejaVu Sans Mono", monospace;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+button {
+    transition: none;
+    animation: none;
+    min-width: 54px;
+    min-height: 28px;
+    padding: 3px 4px 0;
+}
+
+button label {
+    color: #a9b2c0;
+    font: 16px "DejaVu Sans Mono", monospace;
+}
+
+button:hover label {
+    color: #8ab8ff;
+}
+
+button:active label {
+    color: #98c379;
+}

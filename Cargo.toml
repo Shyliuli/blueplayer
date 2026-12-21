@@ -1,0 +1,10 @@
+[package]
+name = "blueplayer"
+version = "0.1.0"
+edition = "2024"
+description = "Bluetooth lyrics and playback controls for Wayland"
+repository = "https://github.com/Shyliuli/blueplayer"
+
+[dependencies]
+gtk4-layer-shell = "0.9"
+gtk = { package = "gtk4", version = "0.11" }
