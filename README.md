@@ -15,7 +15,14 @@ blueplayer
 ```
 
 Run `blueplayer` again to close it. Hover over the lyric for previous,
-play/pause and next. Pausing keeps the controls visible.
+play/pause and next. Pausing keeps the controls visible. Drag the overlay
+to move it. The panel shows track info, progress, and phone battery when
+available. Repeat and shuffle show the modes reported by the phone. Some
+players expose the settings but do not confirm remote changes.
+
+`[历史]` shows the six most recent tracks observed while blueplayer was running,
+not the phone's queue. History and position are saved in
+`$XDG_DATA_HOME/blueplayer` (normally `~/.local/share/blueplayer`).
 
 ## SwayFX
 
